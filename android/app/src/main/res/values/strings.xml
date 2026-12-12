@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_listening">Menunggu desktop</string>
+    <string name="channel_ready">Desktop siap</string>
+    <string name="listening_title">hub menunggu desktop</string>
+    <string name="listening_text">Aplikasi terbuka sendiri saat hub berjalan di komputer di Wi-Fi ini.</string>
+    <string name="ready_title">%1$s siap dipindai</string>
+    <string name="ready_text">Ketuk untuk membuka pemindai QR.</string>
+</resources>
