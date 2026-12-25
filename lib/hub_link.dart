@@ -28,7 +28,16 @@ class HubLink {
   /// QR code from offering an APK from the internet.
   static bool _isLocal(String host) {
     final address = InternetAddress.tryParse(host);
-    if (address == null) return !host.contains('.') || host.endsWith('.local');
+    if (address == null) {
+      // Android also reads 134744072 and 0x08080808 as 8.8.8.8.
+      if (RegExp(
+        r'^(0x[0-9a-f]*|[0-9]+)$',
+        caseSensitive: false,
+      ).hasMatch(host)) {
+        return false;
+      }
+      return !host.contains('.') || host.endsWith('.local');
+    }
     if (address.isLoopback || address.isLinkLocal) return true;
     final b = address.rawAddress;
     if (address.type == InternetAddressType.IPv6) return b[0] & 0xfe == 0xfc;

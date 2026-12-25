@@ -42,6 +42,8 @@ void main() {
       'https://example.com/?t=a',
       'http://example.com/?t=a',
       'http://8.8.8.8:8787/?t=a',
+      'http://134744072:8787/?t=a',
+      'http://0x08080808:8787/?t=a',
       'http://172.32.0.1:8787/?t=a',
       'http://192.168.1.10:8787/',
       'http://192.168.1.10:8787/app.apk?t=a',
