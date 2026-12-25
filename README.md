@@ -86,3 +86,7 @@ Bug reports and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md
 ## Support
 
 If hub saves you time, you can [buy me a coffee](https://buymeacoffee.com/alvinahmad).
+
+## License
+
+[MIT](LICENSE)
