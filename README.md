@@ -15,8 +15,8 @@ The phone app for [hub](https://github.com/qalvinahmad/hub) and [Hub for macOS](
 
 | Project | Runs on | What it does |
 | --- | --- | --- |
-| [hub](https://github.com/qalvinahmad/hub) | Terminal | `hub run` builds a Flutter app and serves it over Wi-Fi |
-| [hub-macos](https://github.com/qalvinahmad/hub-macos) | Mac | Pairs a phone with ADB over Wi-Fi and shows its logs |
+| [hub](https://github.com/qalvinahmad/hub) | Terminal | `hub run` builds a Flutter app and serves it over Wi-Fi; `hub mirror` and `hub mcp` show phones and let agents use them |
+| [hub-macos](https://github.com/qalvinahmad/hub-macos) | Mac | Pairs a phone with ADB over Wi-Fi, shows its logs and screen, and connects agents |
 | **hub-android** | Phone | Scans the QR code of both |
 
 ## What it does
@@ -63,6 +63,15 @@ Copy `build/app/outputs/flutter-apk/app-release.apk` to the phone and open it. T
 3. From now on, scan the Mac's QR code with this app. The first time on a network, Android asks whether to allow it.
 
 That permission lets the app change protected system settings. It uses it only for the Wireless debugging switch, and only when you scan or tap. Uninstall the app to take it back.
+
+## Mirroring and agents
+
+Once Wireless debugging is on, the computer can show and control this phone, and an agent such as Claude Code can use it: tap, type, take screenshots, record the screen and copy photos. This runs over ADB from the computer, so the phone app needs no extra permission.
+
+- On a Mac, open the **Agents** tab in Hub for macOS 0.3.0 or later.
+- Elsewhere, use [`hub mirror` and `hub mcp`](https://github.com/qalvinahmad/hub#mirror-and-control-phones) from hub 0.2.0 or later.
+
+Nothing can use the phone until you approve it on the computer. To cut the connection from the phone, turn off **Debugging Wi-Fi** in this app or in Developer options.
 
 ## Troubleshooting
 
