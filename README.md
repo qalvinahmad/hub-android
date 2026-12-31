@@ -1,3 +1,5 @@
+<p align="center"><img src="android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" width="96" alt="Hub for Android icon" /></p>
+
 # hub for Android
 
 The phone app for [hub](https://github.com/qalvinahmad/hub) and [Hub for macOS](https://github.com/qalvinahmad/hub-macos). It opens its scanner by itself when hub starts on your computer, then installs your Flutter builds or reconnects Wireless debugging.
@@ -97,6 +99,15 @@ Nothing can use the phone until you approve it on the computer. To cut the conne
 ## How it works
 
 Both desktop apps announce themselves every two seconds on UDP port 8788. The announcement holds the computer and project name, never the token or pairing password, so getting a build or pairing still needs the QR code. A foreground service listens for it and opens the scanner once per session.
+
+## Tech stack
+
+Flutter · Dart · Kotlin · mobile_scanner · WebSocket · UDP discovery · PackageInstaller
+
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
 
 ## Contributing
 
