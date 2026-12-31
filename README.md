@@ -11,6 +11,18 @@ The phone app for [hub](https://github.com/qalvinahmad/hub) and [Hub for macOS](
   <img src="docs/debugging.png" width="240" alt="Wireless debugging turned on from the app">
 </p>
 
+## Previews
+
+| | |
+|---|---|
+| ![Scan the QR code](assets/previews/preview-1.png) | ![A build being downloaded](assets/previews/preview-2.png) |
+| ![Build installed](assets/previews/preview-3.png) | ![A failed build with its error](assets/previews/preview-4.png) |
+| ![Permission to install](assets/previews/preview-5.png) | ![Wireless debugging](assets/previews/preview-6.png) |
+
+The first and last pictures come from Android. The others show the app's real screens, drawn in a test with sample data.
+
+[Watch the demo video](assets/demo.mp4)
+
 ## The hub projects
 
 | Project | Runs on | What it does |
